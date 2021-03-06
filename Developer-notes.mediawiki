@@ -1,0 +1,1 @@
+*Last git commit with the direct <code>Makefile</code>: [https://github.com/ioan-chera/eureka-editor/commit/95376d1aa519ab015f2307b00fc56eaaa5a50b82]
